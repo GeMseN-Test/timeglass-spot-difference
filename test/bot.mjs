@@ -15,7 +15,7 @@ const OCCLUDERS = [
   { early: [26, 238, 184, 96], late: [382, 238, 184, 96] },      // bakery tray
   { early: [206, 158, 386, 218], late: null },                    // departing train
   { early: [163, 84, 264, 308], late: null },                     // theatre curtain
-  { early: [356, 200, 214, 204], late: [20, 200, 214, 204] },     // chart screen
+  { early: [356, 200, 224, 204], late: [20, 200, 224, 204] },     // chart screen
 ];
 function inside(d, rect) {
   if (!rect) return false;

@@ -255,11 +255,11 @@ export function drawTheatre(g, alt, shift) {
   // Organ pipes: count is a difference
   const pipes = alt("the-pipes") ? 5 : 7;
   for (let i = 0; i < pipes; i++) {
-    const px = 382 + (i - (pipes - 1) / 2) * 17;
+    const px = 372 + (i - (pipes - 1) / 2) * 15;
     const ph = 92 - Math.abs(i - (pipes - 1) / 2) * 13;
     fillRR(g, px - 7, 330 - ph, 14, ph, 6, "#c9a227");
   }
-  fillRR(g, 330, 330, 104, 34, 6, "#5b3a1e");
+  fillRR(g, 320, 330, 104, 34, 6, "#5b3a1e");
   // Dancer silhouette on stage
   circle(g, 238, 268, 14, "#f3e7cf");
   poly(g, [[238, 282], [208, 356], [268, 356]], "#e56b8c");
@@ -393,16 +393,16 @@ export function drawObservatory(g, alt, shift) {
   g.restore();
   circle(g, 295, 330, 15, "#c9a227");
   const screenX = 356 - shift * 336;
-  fillRR(g, screenX, 200, 214, 204, 12, "#274156");
-  fillRR(g, screenX + 12, 212, 190, 156, 8, "#16263f");
+  fillRR(g, screenX, 200, 224, 204, 12, "#274156");
+  fillRR(g, screenX + 12, 212, 200, 156, 8, "#16263f");
   for (let i = 0; i < 18; i++) star(g, screenX + 30 + ((i * 61) % 160), 228 + ((i * 41) % 120), 5, "#ffe9a8");
   circle(g, screenX + 158, 244, 20, "#f3e7cf");
   circle(g, screenX + 148, 236, 17, "#16263f");
   line(g, screenX + 36, 330, screenX + 84, 292, "#bfe3ea", 3);
   line(g, screenX + 84, 292, screenX + 128, 322, "#bfe3ea", 3);
-  text(g, "STAR CHART SCREEN", screenX + 107, 386, 14, "#ffe9a8");
+  text(g, "STAR CHART SCREEN", screenX + 112, 386, 14, "#ffe9a8");
   circle(g, screenX + 40, 416, 11, "#c9a227");
-  circle(g, screenX + 174, 416, 11, "#c9a227");
+  circle(g, screenX + 184, 416, 11, "#c9a227");
   lamp(g, 140, 220, "#ffe9a8"); lamp(g, 452, 220, "#ffe9a8");
 }
 

@@ -14,6 +14,7 @@ export function attachInput(canvas, api) {
   }
 
   canvas.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
     const p = toCanvas(event);
     const now = performance.now();
     if (state.phase !== "playing") {
@@ -33,6 +34,7 @@ export function attachInput(canvas, api) {
   });
 
   window.addEventListener("keydown", (event) => {
+    if (event.repeat) return;
     const now = performance.now();
     if (event.code === "Space") {
       event.preventDefault();

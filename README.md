@@ -46,8 +46,9 @@ are visible now, and how many are concealed until you shift.
 
 ## Run it
 
-Open `game/index.html` in a desktop browser — static files, no network,
-no build step. All art is drawn in canvas code; all sound is procedural
+Serve the repo with any static file server (for example
+`python3 -m http.server`) and open `game/index.html` in a desktop
+browser — static files, no network requests, no build step. All art is drawn in canvas code; all sound is procedural
 WebAudio. `main.ts` (Node 22) hands the game in: it copies `game/` and
 `screenshots/` to the output directory and writes `dossier.json` with
 the kit's `buildDossier`.

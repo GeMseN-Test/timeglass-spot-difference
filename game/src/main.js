@@ -57,6 +57,7 @@ export function startScene(index, keepScore) {
 }
 
 export function restartCampaign() {
+  state.frozen = false;
   state.score = 0;
   state.hints = 3;
   state.sceneStartScore = 0;
@@ -126,6 +127,10 @@ export function useHint(now) {
   const visible = diffs.filter((d) => !state.found.has(d.id) && isVisibleInMoment(d, state.moment));
   if (visible.length === 0) {
     state.message = "Nothing unfound is visible in this moment — SHIFT TIME. Hint not spent.";
+    return;
+  }
+  if (state.hintDiff && now < state.hintUntil) {
+    state.message = "Hint ring is already active — follow it before spending another.";
     return;
   }
   if (state.hints <= 0) {

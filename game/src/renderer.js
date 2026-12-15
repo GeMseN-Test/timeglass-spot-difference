@@ -179,8 +179,8 @@ export function drawGame(g, state, now) {
   fillRR(g, sb.x, sb.y, sb.w, sb.h, 18, glow ? "#ffd34d" : "#4a2c50");
   text(g, "◐ SHIFT TIME  " + scene.times[state.moment] + " → " + scene.times[1 - state.moment],
     sb.x + sb.w / 2, sb.y + 28, 26, glow ? "#241a3d" : "#ffe9a8", "center", "900");
-  text(g, scene.shiftVerb + " · " + visibleLeft + " visible · " + concealedLeft + " concealed",
-    sb.x + sb.w / 2, sb.y + 58, 15, glow ? "#5b3a1e" : "#e8d8ff");
+  text(g, "Keep hunting " + visibleLeft + " here · shift uncovers " + concealedLeft + " concealed",
+    sb.x + sb.w / 2, sb.y + 58, 16, glow ? "#5b3a1e" : "#e8d8ff");
   const hb = LAYOUT.hintBtn;
   fillRR(g, hb.x, hb.y, hb.w, hb.h, 16, state.hints > 0 ? "#37505e" : "#372a57");
   text(g, "◎ HINT × " + state.hints, hb.x + hb.w / 2, hb.y + 30, 23, "#bfe3ea", "center", "900");
